@@ -15,6 +15,7 @@ def start_all():
     print("================================================================")
     print("   CineMind AI: Intelligent Movie Discovery & Planning Agent")
     print("================================================================")
+    print("started from where and there you go mother fcker")
     
     root_dir = os.path.dirname(os.path.abspath(__file__))
     ai_dir = os.path.join(root_dir, "apps", "ai-service")
