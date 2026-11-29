@@ -6,7 +6,8 @@ print(f"Presentation has {len(prs.slides)} slides.")
 for idx, slide in enumerate(prs.slides):
     print(f"\n==========================================")
     print(f"SLIDE {idx+1}")
-    print(f"==========================================")
+
+    print("enddd/////////")
     
     pictures = [s.name for s in slide.shapes if s.shape_type == pptx.enum.shapes.MSO_SHAPE_TYPE.PICTURE]
     tables = [s.name for s in slide.shapes if s.shape_type == pptx.enum.shapes.MSO_SHAPE_TYPE.TABLE]
