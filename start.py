@@ -35,7 +35,7 @@ def start_all():
     )
 
     print("\n----------------------------------------------------------------")
-    print("  Application successfully started!")
+    print("  Application successfully started")
     print("  Web Application:   http://localhost:4000")
     print("  REST API Gateway:  http://localhost:4000/api/v1")
     print("  AI FastAPI Docs:   http://127.0.0.1:8001/docs")
@@ -47,7 +47,7 @@ def start_all():
         while True:
             time.sleep(1)
     except KeyboardInterrupt:
-        print("\nShutting down services...")
+        print("\nShutting down services........ i hope you had a crazy expirence!")
         ai_proc.terminate()
         api_proc.terminate()
         print("Done.")
