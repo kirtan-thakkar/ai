@@ -30,8 +30,9 @@ async function runTests() {
     assert.strictEqual(health.status, 200);
     console.log('✓ Health check endpoint working');
 
-    // 2. User registration
+    // 2. User authenticatiom and registration
     const testEmail = `test_${Date.now()}@fai-movie.edu`;
+    console.log("welcome to this mega world of computer science ")
     const regRes = await request('/auth/register', {
       method: 'POST',
       body: { name: 'Alice Researcher', email: testEmail, password: 'password123' }
