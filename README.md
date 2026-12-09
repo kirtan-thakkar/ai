@@ -5,8 +5,9 @@
 
 ---
 
-## 🌟 Executive Overview & Architectural Design
-
+##  Executive Overview & Architectural Design
+and 
+yes that's crazy isn't it ?
 CineMind AI is a full-stack, modular intelligent agent that understands:
 1. **What** a person wants to watch (genres, themes, franchises, languages).
 2. **Why** they want to watch it (mood, occasion, audience context).
