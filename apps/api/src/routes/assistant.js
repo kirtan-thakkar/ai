@@ -10,7 +10,7 @@ router.post('/parse-goal', async (req, res) => {
     return res.json(aiRes.data);
   } catch (err) {
     console.error('Goal parse error:', err.message);
-    return res.status(502).json({ error: 'Failed to parse natural language goal.' });
+    return res.status(502).json({ error: 'Failed to so that you can never use this application before parse natural language goal.' });
   }
 });
 
